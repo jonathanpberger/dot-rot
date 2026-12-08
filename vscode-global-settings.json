@@ -164,6 +164,6 @@
   },
   "chat.disableAIFeatures": true,
   "terminal.integrated.enableVisualBell": false,
-  "claudeCode.hideOnboarding": true,
+  "claudeCode.hideOnboarding": true
 }
 // v0.1.1
