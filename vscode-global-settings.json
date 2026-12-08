@@ -8,7 +8,7 @@
   "code-runner.clearPreviousOutput": false,
   "code-runner.fileDirectoryAsCwd": true,
   "code-runner.ignoreSelection": true,
-
+  "color-highlight.languages": ["css", "scss", "less"],
   "security.workspace.trust.untrustedFiles": "open",
   "highlight.regexes": {
     "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *TODO(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
@@ -139,7 +139,7 @@
     "vals",
     "Vivek"
   ],
-  "editor.accessibilitySupport": "on",
+  "editor.accessibilitySupport": "off",
   "code-runner.customCommand": "alias",
   "terminal.integrated.defaultProfile.osx": "zsh",
   "workbench.colorTheme": "Light+",
@@ -159,7 +159,11 @@
   "print.folder.includeFileList": false,
   "github.copilot.nextEditSuggestions.enabled": true,
   "accessibility.signals.terminalBell": {
-    "sound": "off"
+    "sound": "off",
+    "announcement": "off"
   },
-  "chat.disableAIFeatures": true
+  "chat.disableAIFeatures": true,
+  "terminal.integrated.enableVisualBell": false,
+  "claudeCode.hideOnboarding": true,
 }
+// v0.1.1

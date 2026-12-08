@@ -1,0 +1,25 @@
+// 0.8.0
+//
+// rules at https://github.com/markdownlint/markdownlint/blob/main/docs/RULES.md#md036---emphasis-used-instead-of-a-header 
+{
+  "default": true,
+  // Laissez-faire basics
+  "MD013": false, // line length
+  "MD033": false, // inline HTML
+  "MD041": false, // first line must be H1
+  // Heading style / duplicates / spacing (turn off the noisy ones)
+  "MD003": false, // heading style (atx/setext)
+  "MD022": false, // blanks around headings
+  "MD024": false, // duplicate headings
+  "MD025": false, // single H1
+  "MD026": false, // trailing punctuation in headings
+  "MD036": true, // Emphasis used instead of a header
+  // Lists (these are the usual “why are you yelling at me” rules)
+  "MD007": false, // ul indent
+  "MD029": false, // ordered list prefix
+  "MD030": false, // spaces after list markers
+  "MD032": false, // blanks around lists
+  // Code blocks
+  "MD040": false, // fenced code language required
+  "MD046": false // code block style
+}
