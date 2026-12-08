@@ -12,15 +12,18 @@ rm -f ~/.oh-my-zsh/custom/aliases.zsh
 rm -f ~/.oh-my-zsh/custom/plugins/gday/gday.plugin.zsh
 rm -f ~/.oh-my-zsh/custom/plugins/gh_project/gh_project.plugin.zsh
 rm -f ~/.config/starship.toml
+rm -f ~/.config/rex/init.lua
 
 # Create directories if they don't exist
 mkdir -p ~/.oh-my-zsh/custom/plugins/gday
 mkdir -p ~/.oh-my-zsh/custom/plugins/gh_project
 mkdir -p ~/.config
+mkdir -p ~/.config/rex
 
 # Create new symlinks
 ln -s ~/workspace/dot-rot/aliases.zsh ~/.oh-my-zsh/custom/aliases.zsh
 ln -s ~/workspace/dot-rot/config/starship.toml ~/.config/starship.toml
+ln -s ~/workspace/dot-rot/config/rex/init.lua ~/.config/rex/init.lua
 ln -s ~/workspace/dot-rot/plugins/gday/gday.plugin.zsh ~/.oh-my-zsh/custom/plugins/gday/gday.plugin.zsh
 ln -s ~/workspace/dot-rot/plugins/gh_project/gh_project.plugin.zsh ~/.oh-my-zsh/custom/plugins/gh_project/gh_project.plugin.zsh
 
